@@ -8,9 +8,9 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 
 setup(
     name="notify-africa-sms",
-    version="2.0.0",  # Increment to next available version
+    version="1.0.0",
     author="Godfrey Enosh",
-    author_email="godfreyenos360@gmail.com",
+    author_email="godfrey@ipfsoftwares.com",
     description="Python SDK for Notify Africa SMS API",
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",
